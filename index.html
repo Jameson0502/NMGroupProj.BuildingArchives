@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Building Our History</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&family=Faustina:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+</head>
+<body>
+  <header class="site-bar" id="site-bar">
+    <a class="site-bar-title" href="#top">Building Our History</a>
+    <nav aria-label="Jump to a section">
+      <a href="#building-1">Building 1</a>
+      <a href="#building-2">Building 2</a>
+      <a href="#building-3">Building 3</a>
+      <a href="#timeline">Timeline</a>
+    </nav>
+  </header>
+
+  <main class="page" id="top">
+    <div class="intro">
+      <h1>Building Our History</h1>
+      <p>Our project is centered around the idea of memorializing buildings that have been, or will be, destroyed due to expansion and infrastructure renovation. Buildings carry a lot of history and when we knock them down we are also erasing that history. Each of us chose one building from the past or present to replicate as a detailed and intricate 3D model. One is Haywood Famous, one of the businesses lost or affected by the I-26 expansion on Haywood road. Another is the Nantahala Hotel in Southside. The third is the original Battery Park Hotel, which was torn down and replaced. Other examples of times of rapid expansion or construction that led to many buildings being demolished or changed include the expansion of the 240 in the 1960s, the expansion of I-40 finished by the 1980s, and the Crosstown expressway in the 50s. Urban renewal also cleared most of Southside, a historically Black neighborhood just south of downtown and near what is now the River Arts District. Each video has its own artist statement that describes the history and importance of the building. It illustrates a pattern of how expansion can oftentimes result in a loss of personality and community hubs in order to improve infrastructure. This installation functions as a memorial and historical timeline of change in Asheville.</p>
+    </div>
+
+    <!-- Building 1: model (wide) | photo (narrow), text box underneath -->
+    <article class="row row-1" id="building-1">
+      <figure class="media">
+        <div class="media-toggle" role="group" aria-label="View building 1 as">
+          <button type="button" class="on" data-show="model" aria-pressed="true">Explore model</button>
+          <button type="button" data-show="video" aria-pressed="false">Watch video</button>
+        </div>
+        <button type="button" class="fs-btn" aria-label="Full screen">Full screen</button>
+
+        <div class="media-pane" data-pane="model">
+          <model-viewer src="3DModel/model1.glb"
+            alt="Interactive 3D model of Haywood Famous"
+            camera-controls auto-rotate auto-rotate-delay="3000"
+            touch-action="pan-y"
+            min-camera-orbit="auto auto 20%"
+            max-camera-orbit="auto auto 300%"
+            environment-image="neutral" exposure="1.1"
+            shadow-intensity="1" shadow-softness="1"
+            loading="lazy"></model-viewer>
+        </div>
+
+        <div class="media-pane" data-pane="video" hidden>
+          <video controls preload="metadata">
+            <source src="video/building1.mp4" type="video/mp4">
+    
+          </video>
+        </div>
+
+        <figcaption class="sr-only">3D model and video of Haywood Famous</figcaption>
+      </figure>
+
+      <figure class="photo">
+        <img src="img/building1.jpeg" alt="Photo of Haywood Famous" loading="lazy">
+        <figcaption>Haywood Famous photo: Josh Bell, Asheville Citizen Times, 2026.</figcaption>
+      </figure>
+
+      <div class="text-box">
+        <div class="text-head">
+          <p class="label">Building 1</p>
+          <h2>Haywood Famous</h2>
+          <dl class="facts">
+            <div><dt>Location</dt><dd>528 Haywood Road</dd></div>
+            <div><dt>Standing</dt><dd>1900s to 2026</dd></div>
+            <div><dt>Cause</dt><dd>I-26 expansion</dd></div>
+          </dl>
+        </div>
+        <div class="text-body">
+          <p>Artist statement goes here.</p>
+          <p>A second paragraph can continue the history of the building.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Building 2: photo (narrow) | model (wide), text box underneath -->
+    <article class="row row-2" id="building-2">
+      <figure class="photo">
+        <img src="img/building2.jpg" alt="Photo of the Nantahala Hotel on Depot Street" loading="lazy">
+        <figcaption>Nantahala Hotel on Depot Street, circa 1968. HACA archives, Special Collections, Ramsey Library, UNC-Asheville.</figcaption>
+      </figure>
+
+      <figure class="media">
+        <div class="media-toggle" role="group" aria-label="View building 2 as">
+          <button type="button" class="on" data-show="model" aria-pressed="true">Explore model</button>
+          <button type="button" data-show="video" aria-pressed="false">Watch video</button>
+        </div>
+        <button type="button" class="fs-btn" aria-label="Full screen">Full screen</button>
+
+        <div class="media-pane" data-pane="model">
+          <model-viewer src="3DModel/model2.glb"
+            alt="Interactive 3D model of the Nantahala Hotel"
+            camera-controls auto-rotate auto-rotate-delay="3000"
+            touch-action="pan-y"
+            min-camera-orbit="auto auto 20%"
+            max-camera-orbit="auto auto 300%"
+            environment-image="neutral" exposure="1.1"
+            shadow-intensity="1" shadow-softness="1"
+            loading="lazy"></model-viewer>
+        </div>
+
+        <div class="media-pane" data-pane="video" hidden>
+          <video controls preload="metadata">
+            <source src="video/building2.mp4" type="video/mp4">
+            
+          </video>
+        </div>
+
+        <figcaption class="sr-only">3D model and video of the Nantahala Hotel</figcaption>
+      </figure>
+
+      <div class="text-box">
+        <div class="text-head">
+          <p class="label">Building 2</p>
+          <h2>Nantahala Hotel</h2>
+          <dl class="facts">
+            <div><dt>Location</dt><dd>Southside, Depot Street</dd></div>
+            <div><dt>Standing</dt><dd>By 1932 to Unknown (documented 1971)</dd></div>
+            <div><dt>Cause</dt><dd>East Riverside urban renewal</dd></div>
+          </dl>
+        </div>
+     <div class="text-body">
+          <p>The Nantahala Hotel once stood at 422 Depot Street in Southside, a historically Black community in Asheville. The 1932 city directory associates the hotel with Hattie Epps and Lillie Rollins, while later directories place it at 422 Depot Street. By 1971, HACA photographs identified the building as the ABC Store Nantahala Hotel. Southside was an important business center for Asheville's African American community. The hotel was eventually lost during the East Riverside urban renewal project, although its exact demolition date remains unknown. Records of individual demolitions have been difficult to establish. The area was home to approximately 3,902 residents, and much of its history was left underdocumented. Being able to contribute to the archival work is empowering.</p>
+
+          <p>I built the model primarily from the reference photo from the UNCA archives and from fire maps of the area. Using the map, I created an appropriately scaled building base to work off of. I set up a camera in a perspective that matches the archive photo so I could build the building proportionally. Not many images of the Nantahala Hotel were recorded, so much of its appearance has been lost. Logical inferences were made from the map, including the locations of windows.</p>
+
+          <p>Asheville is my hometown. Being able to archive buildings lost to history has been an amazing opportunity to connect with its history and contribute to it The model helps to keep alive this building history that was once lost to time. Although it is no longer there, its history can be remembered because of this.</p>
+</div>
+      </div>
+    </article>
+
+    <!-- Building 3: model (wide) | photo (narrow), text box underneath -->
+    <article class="row row-3" id="building-3">
+      <figure class="media">
+        <div class="media-toggle" role="group" aria-label="View building 3 as">
+          <button type="button" class="on" data-show="model" aria-pressed="true">Explore model</button>
+          <button type="button" data-show="video" aria-pressed="false">Watch video</button>
+        </div>
+        <button type="button" class="fs-btn" aria-label="Full screen">Full screen</button>
+
+        <div class="media-pane" data-pane="model">
+          <model-viewer src="3DModel/model3.glb"
+            alt="Interactive 3D model of the original Battery Park Hotel"
+            camera-controls auto-rotate auto-rotate-delay="3000"
+            touch-action="pan-y"
+            min-camera-orbit="auto auto 20%"
+            max-camera-orbit="auto auto 300%"
+            environment-image="neutral" exposure="1.1"
+            shadow-intensity="1" shadow-softness="1"
+            loading="lazy"></model-viewer>
+        </div>
+
+        <div class="media-pane" data-pane="video" hidden>
+          <video controls preload="metadata">
+            <source src="video/building3.mp4" type="video/mp4">
+            
+          </video>
+        </div>
+
+        <figcaption class="sr-only">3D model and video of the original Battery Park Hotel</figcaption>
+      </figure>
+
+      <figure class="photo">
+        <img src="img/building3.jpeg" alt="Postcard of the original Battery Park Hotel" loading="lazy">
+        <figcaption>Original Battery Park Hotel, 1909 postcard. Photographed by Jameson Gaston.</figcaption>
+      </figure>
+
+      <div class="text-box">
+        <div class="text-head">
+          <p class="label">Building 3</p>
+          <h2>Battery Park Hotel</h2>
+          <dl class="facts">
+            <div><dt>Location</dt><dd>Battery Park Hill</dd></div>
+            <div><dt>Standing</dt><dd>1888 to 1923</dd></div>
+            <div><dt>Cause</dt><dd>Replaced by a new hotel</dd></div>
+          </dl>
+        </div>
+        <div class="text-body">
+          <p>Artist statement goes here.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Timeline + sources -->
+<footer class="text-box" id="timeline">
+  <p class="label">Timeline</p>
+  <h2>Sources and credits</h2>
+  <ol class="timeline">
+    <li><strong>1888</strong> Original Battery Park Hotel completed</li>
+    <li><strong>1923</strong> Battery Park Hotel demolition begins</li>
+    <li><strong>By 1932</strong> Nantahala Hotel standing in Southside</li>
+    <li><strong>1966</strong> Southside renewal study published</li>
+    <li><strong>1971</strong> Nantahala Hotel last documented</li>
+    <li><strong>2026</strong> Haywood Famous lost to I-26 expansion</li>
+  </ol>
+
+  <div class="credit-lists">
+    <div>
+      <h3>Photo credits</h3>
+      <ul class="sources">
+        <li>Haywood Famous: Josh Bell, Asheville Citizen Times, 2026.</li>
+        <li>Nantahala Hotel, circa 1968: Housing Authority of the City of Asheville (HACA) archives, Special Collections, Ramsey Library, UNC-Asheville.</li>
+        <li>Original Battery Park Hotel 1909 postcard: photographed by Jameson Gaston.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Sources</h3>
+      <ul class="sources">
+        <li>Buncombe County Special Collections, "Restoring Our Memory of Southside."</li>
+        <li>Sanborn Fire Insurance maps of Asheville, 1925 to 1951.</li>
+        <li>North Carolina Architects and Builders, "Battery Park Hotel."</li>
+        <li>Mountain Xpress, coverage of the 1923 demolition of the original Battery Park Hotel.</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+  </main>
+
+  <script>
+    // Site bar: hides on scroll down, returns only on a FAST scroll up
+    (function () {
+      var bar = document.getElementById('site-bar');
+      var SHOW_SPEED = 1.5;   // px per ms upward needed to show (raise = harder to trigger)
+      var TOP_ZONE = 80;      // always visible near the top of the page
+      var lastY = window.scrollY;
+      var lastT = performance.now();
+      var ticking = false;
+
+      function update() {
+        var y = window.scrollY;
+        var t = performance.now();
+        var dy = y - lastY;
+        var dt = Math.max(t - lastT, 1);
+
+        if (y < TOP_ZONE) {
+          bar.classList.remove('hidden');
+        } else if (dy > 0) {
+          bar.classList.add('hidden');
+        } else if (dy < 0 && (-dy / dt) > SHOW_SPEED) {
+          bar.classList.remove('hidden');
+        }
+
+        lastY = y;
+        lastT = t;
+        ticking = false;
+      }
+
+      window.addEventListener('scroll', function () {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(update);
+        }
+      }, { passive: true });
+
+      // Keyboard users tabbing into the bar should always see it
+      bar.addEventListener('focusin', function () {
+        bar.classList.remove('hidden');
+      });
+    })();
+
+    // Model / video toggle
+    document.querySelectorAll('.media').forEach(function (media) {
+      var buttons = media.querySelectorAll('.media-toggle button');
+      var panes = media.querySelectorAll('.media-pane');
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var show = btn.dataset.show;
+          buttons.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('on', active);
+            b.setAttribute('aria-pressed', active);
+          });
+          panes.forEach(function (pane) {
+            pane.hidden = pane.dataset.pane !== show;
+            // pause video when switching back to the model
+            var video = pane.querySelector('video');
+            if (video && pane.hidden) video.pause();
+          });
+        });
+      });
+
+      // Full screen
+      var fs = media.querySelector('.fs-btn');
+      if (fs) {
+        if (!media.requestFullscreen) { fs.hidden = true; }
+        fs.addEventListener('click', function () {
+          if (document.fullscreenElement) { document.exitFullscreen(); }
+          else { media.requestFullscreen(); }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
