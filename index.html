@@ -30,32 +30,19 @@
     <!-- Building 1: model (wide) | photo (narrow), text box underneath -->
     <article class="row row-1" id="building-1">
       <figure class="media">
-        <div class="media-toggle" role="group" aria-label="View building 1 as">
-          <button type="button" class="on" data-show="model" aria-pressed="true">Explore model</button>
-          <button type="button" data-show="video" aria-pressed="false">Watch video</button>
-        </div>
         <button type="button" class="fs-btn" aria-label="Full screen">Full screen</button>
 
-        <div class="media-pane" data-pane="model">
-          <model-viewer src="3DModel/model1.glb"
-            alt="Interactive 3D model of Haywood Famous"
-            camera-controls auto-rotate auto-rotate-delay="3000"
-            touch-action="pan-y"
-            min-camera-orbit="auto auto 20%"
-            max-camera-orbit="auto auto 300%"
-            environment-image="neutral" exposure="1.1"
-            shadow-intensity="1" shadow-softness="1"
-            loading="lazy"></model-viewer>
-        </div>
+        <model-viewer src="3DModel/model1.glb"
+          alt="Interactive 3D model of Haywood Famous"
+          camera-controls auto-rotate auto-rotate-delay="3000"
+          touch-action="pan-y"
+          min-camera-orbit="auto auto 20%"
+          max-camera-orbit="auto auto 300%"
+          environment-image="neutral" exposure="1.1"
+          shadow-intensity="1" shadow-softness="1"
+          loading="lazy"></model-viewer>
 
-        <div class="media-pane" data-pane="video" hidden>
-          <video controls preload="metadata">
-            <source src="video/building1.mp4" type="video/mp4">
-    
-          </video>
-        </div>
-
-        <figcaption class="sr-only">3D model and video of Haywood Famous</figcaption>
+        <figcaption class="sr-only">3D model of Haywood Famous</figcaption>
       </figure>
 
       <figure class="photo">
@@ -88,31 +75,19 @@
       </figure>
 
       <figure class="media">
-        <div class="media-toggle" role="group" aria-label="View building 2 as">
-          <button type="button" class="on" data-show="model" aria-pressed="true">Explore model</button>
-          <button type="button" data-show="video" aria-pressed="false">Watch video</button>
-        </div>
         <button type="button" class="fs-btn" aria-label="Full screen">Full screen</button>
 
         <model-viewer src="3DModel/model2.glb"
           alt="Interactive 3D model of the Nantahala Hotel"
-             camera-controls auto-rotate auto-rotate-delay="3000"
-            touch-action="pan-y"
-            min-camera-orbit="auto auto 20%"
-            max-camera-orbit="auto auto 300%"
-            environment-image="neutral" exposure="1.1"
-            shadow-intensity="1" shadow-softness="1"
-            loading="lazy"></model-viewer>
-        </div>
+          camera-controls auto-rotate auto-rotate-delay="3000"
+          touch-action="pan-y"
+          min-camera-orbit="auto auto 20%"
+          max-camera-orbit="auto auto 300%"
+          environment-image="neutral" exposure="1.1"
+          shadow-intensity="1" shadow-softness="1"
+          loading="lazy"></model-viewer>
 
-        <div class="media-pane" data-pane="video" hidden>
-          <video controls preload="metadata">
-            <source src="video/building2.mp4" type="video/mp4">
-            
-          </video>
-        </div>
-
-        <figcaption class="sr-only">3D model and video of the Nantahala Hotel</figcaption>
+        <figcaption class="sr-only">3D model of the Nantahala Hotel</figcaption>
       </figure>
 
       <div class="text-box">
@@ -125,45 +100,32 @@
             <div><dt>Cause</dt><dd>East Riverside urban renewal</dd></div>
           </dl>
         </div>
-     <div class="text-body">
+        <div class="text-body">
           <p>The Nantahala Hotel once stood at 422 Depot Street in Southside, a historically Black community in Asheville. The 1932 city directory associates the hotel with Hattie Epps and Lillie Rollins. By 1971, HACA photographs identified the building as the ABC Store Nantahala Hotel. Southside was home to much of Asheville's African American community. The hotel was eventually lost during the East Riverside urban renewal project, although its exact demolition date remains unknown. Records of individual demolitions have been difficult to establish. The area was home to approximately 3,902 residents, and much of its history was left underdocumented. Being able to contribute to the archival work is empowering.</p>
-          
+
           <p>I built the model primarily from the reference photo from the UNCA archives and from fire maps of the area. Using the map, I created an appropriately scaled building base to work off of. I set up a camera in a perspective that matches the archive photo so I could build the building proportionally. Not many images of the Nantahala Hotel were recorded, so much of its appearance has been lost. Logical inferences were made from the map, including the locations of windows.</p>
 
           <p>Asheville is my hometown. Being able to archive buildings lost to history has been an amazing opportunity to connect with its history and contribute to it The model helps to keep alive this building history that was once lost to time. Although it is no longer there, its history can be remembered because of this.</p>
-</div>
+        </div>
       </div>
     </article>
 
     <!-- Building 3: model (wide) | photo (narrow), text box underneath -->
     <article class="row row-3" id="building-3">
       <figure class="media">
-        <div class="media-toggle" role="group" aria-label="View building 3 as">
-          <button type="button" class="on" data-show="model" aria-pressed="true">Explore model</button>
-          <button type="button" data-show="video" aria-pressed="false">Watch video</button>
-        </div>
         <button type="button" class="fs-btn" aria-label="Full screen">Full screen</button>
 
-        <div class="media-pane" data-pane="model">
-          <model-viewer src="3DModel/model3.glb"
-            alt="Interactive 3D model of the original Battery Park Hotel"
-            camera-controls auto-rotate auto-rotate-delay="3000"
-            touch-action="pan-y"
-            min-camera-orbit="auto auto 20%"
-            max-camera-orbit="auto auto 300%"
-            environment-image="neutral" exposure="1.1"
-            shadow-intensity="1" shadow-softness="1"
-            loading="lazy"></model-viewer>
-        </div>
+        <model-viewer src="3DModel/model3.glb"
+          alt="Interactive 3D model of the original Battery Park Hotel"
+          camera-controls auto-rotate auto-rotate-delay="3000"
+          touch-action="pan-y"
+          min-camera-orbit="auto auto 20%"
+          max-camera-orbit="auto auto 300%"
+          environment-image="neutral" exposure="1.1"
+          shadow-intensity="1" shadow-softness="1"
+          loading="lazy"></model-viewer>
 
-        <div class="media-pane" data-pane="video" hidden>
-          <video controls preload="metadata">
-            <source src="video/building3.mp4" type="video/mp4">
-            
-          </video>
-        </div>
-
-        <figcaption class="sr-only">3D model and video of the original Battery Park Hotel</figcaption>
+        <figcaption class="sr-only">3D model of the original Battery Park Hotel</figcaption>
       </figure>
 
       <figure class="photo">
@@ -188,37 +150,37 @@
     </article>
 
     <!-- Timeline + sources -->
-<footer class="text-box" id="timeline">
-  <p class="label">Timeline</p>
-  <h2>Sources and credits</h2>
-  <ol class="timeline">
-    <li><strong>1888</strong> Original Battery Park Hotel completed</li>
-    <li><strong>1923</strong> Battery Park Hotel demolition begins</li>
-    <li><strong>By 1932</strong> Nantahala Hotel standing in Southside</li>
-    <li><strong>1971</strong> Nantahala Hotel last documented</li>
-    <li><strong>2026</strong> Haywood Famous lost to I-26 expansion</li>
-  </ol>
+    <footer class="text-box" id="timeline">
+      <p class="label">Timeline</p>
+      <h2>Sources and credits</h2>
+      <ol class="timeline">
+        <li><strong>1888</strong> Original Battery Park Hotel completed</li>
+        <li><strong>1923</strong> Battery Park Hotel demolition begins</li>
+        <li><strong>By 1932</strong> Nantahala Hotel standing in Southside</li>
+        <li><strong>1971</strong> Nantahala Hotel last documented</li>
+        <li><strong>2026</strong> Haywood Famous lost to I-26 expansion</li>
+      </ol>
 
-  <div class="credit-lists">
-    <div>
-      <h3>Photo credits</h3>
-      <ul class="sources">
-        <li>Haywood Famous: Josh Bell, Asheville Citizen Times, 2026.</li>
-        <li>Nantahala Hotel, circa 1968: Housing Authority of the City of Asheville (HACA) archives, Special Collections, Ramsey Library, UNC-Asheville.</li>
-        <li>Original Battery Park Hotel 1909 postcard: photographed by Jameson Gaston.</li>
-      </ul>
-    </div>
-    <div>
-      <h3>Sources</h3>
-      <ul class="sources">
-        <li>Buncombe County Special Collections, "Restoring Our Memory of Southside."</li>
-        <li>Sanborn Fire Insurance maps of Asheville, 1925 to 1951.</li>
-        <li>North Carolina Architects and Builders, "Battery Park Hotel."</li>
-        <li>Mountain Xpress, coverage of the 1923 demolition of the original Battery Park Hotel.</li>
-      </ul>
-    </div>
-  </div>
-</footer>
+      <div class="credit-lists">
+        <div>
+          <h3>Photo credits</h3>
+          <ul class="sources">
+            <li>Haywood Famous: Josh Bell, Asheville Citizen Times, 2026.</li>
+            <li>Nantahala Hotel, circa 1968: Housing Authority of the City of Asheville (HACA) archives, Special Collections, Ramsey Library, UNC-Asheville.</li>
+            <li>Original Battery Park Hotel 1909 postcard: photographed by Jameson Gaston.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Sources</h3>
+          <ul class="sources">
+            <li>Buncombe County Special Collections, "Restoring Our Memory of Southside."</li>
+            <li>Sanborn Fire Insurance maps of Asheville, 1925 to 1951.</li>
+            <li>North Carolina Architects and Builders, "Battery Park Hotel."</li>
+            <li>Mountain Xpress, coverage of the 1923 demolition of the original Battery Park Hotel.</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
   </main>
 
   <script>
@@ -263,37 +225,15 @@
       });
     })();
 
-    // Model / video toggle
+    // Full screen buttons
     document.querySelectorAll('.media').forEach(function (media) {
-      var buttons = media.querySelectorAll('.media-toggle button');
-      var panes = media.querySelectorAll('.media-pane');
-
-      buttons.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var show = btn.dataset.show;
-          buttons.forEach(function (b) {
-            var active = b === btn;
-            b.classList.toggle('on', active);
-            b.setAttribute('aria-pressed', active);
-          });
-          panes.forEach(function (pane) {
-            pane.hidden = pane.dataset.pane !== show;
-            // pause video when switching back to the model
-            var video = pane.querySelector('video');
-            if (video && pane.hidden) video.pause();
-          });
-        });
-      });
-
-      // Full screen
       var fs = media.querySelector('.fs-btn');
-      if (fs) {
-        if (!media.requestFullscreen) { fs.hidden = true; }
-        fs.addEventListener('click', function () {
-          if (document.fullscreenElement) { document.exitFullscreen(); }
-          else { media.requestFullscreen(); }
-        });
-      }
+      if (!fs) return;
+      if (!media.requestFullscreen) { fs.hidden = true; }
+      fs.addEventListener('click', function () {
+        if (document.fullscreenElement) { document.exitFullscreen(); }
+        else { media.requestFullscreen(); }
+      });
     });
   </script>
 </body>
