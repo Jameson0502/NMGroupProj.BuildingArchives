@@ -30,21 +30,31 @@
     <!-- Building 1: model (wide) | photo (narrow), text box underneath -->
     <article class="row row-1" id="building-1">
       <figure class="media">
+        <div class="media-toggle" role="group" aria-label="View building 1 as">
+          <button type="button" class="on" data-show="model" aria-pressed="true">Explore model</button>
+          <button type="button" data-show="video" aria-pressed="false">Watch video</button>
+        </div>
         <button type="button" class="fs-btn" aria-label="Full screen">Full screen</button>
 
-<model-viewer src="3DModel/model1.glb"
-  alt="Interactive 3D model of Haywood Famous"
-  camera-controls auto-rotate auto-rotate-delay="3000"
-  touch-action="pan-y"
-  min-camera-orbit="auto auto 70%"
-  max-camera-orbit="auto auto 300%"
-  environment-image="neutral" exposure="1.1"
-  shadow-intensity="1" shadow-softness="1"
-  loading="lazy"></model-viewer>
+        <div class="media-pane" data-pane="model">
+          <model-viewer src="3DModel/model1.glb"
+            alt="Interactive 3D model of Haywood Famous"
+          camera-controls auto-rotate auto-rotate-delay="3000"
+          touch-action="pan-y"
+          min-camera-orbit="auto auto 20%"
+          max-camera-orbit="auto auto 300%"
+          environment-image="neutral" exposure="1.1"
+          shadow-intensity="1" shadow-softness="1"
+          loading="lazy"></model-viewer>
+        </div>
 
-  
+        <div class="media-pane" data-pane="video" hidden>
+          <video controls preload="metadata">
+            <source src="video/building1.mp4" type="video/mp4">
+          </video>
+        </div>
 
-        <figcaption class="sr-only">3D model of Haywood Famous</figcaption>
+        <figcaption class="sr-only">3D model and video of Haywood Famous</figcaption>
       </figure>
 
       <figure class="photo">
@@ -63,7 +73,7 @@
           </dl>
         </div>
         <div class="text-body">
-          <p>Haywood Famous opened in 2024, and was only open for two years before being set to be demolished. Eva Rodriguez-Cué opened Haywood Famous to be an artistic hub, and a late-night sober community. After graduating from UNC Asheville, she followed her long-held dream of opening a cafe. A first generation Cuban American, Eva crafted her cafe and her menu from her love of Cuban coffee and her family. It was an untraditional coffee shop, as it didn't open until the afternoon, and stayed open late into the night. The cafe hosted many local artists, both retailing local pieces, and hosting performances. In the heart of West Asheville, it was a beloved community space. Then, in 2026, Eva was notified by the NC Department of Transportation that her building would be acquired and torn down, in order to expand the I-26 highway. Initially Eva planned to use the compensation provided to re-open Haywood Famous, and find even better ways to serve her community, but the financial reality became unrealistic. Haywood Famous was already in a tough spot after Hurricane Helene, and even after scaling down to being the only employee, the business was not sustainable. As of December, Eva has left Asheville, and taken Haywood Famous with her.</p>
+          <p>Haywood Famous opened in 2024, and was only open for two years before being set to be demolished. Eva Rodriguez-Cué opened Haywood Famous to be an artistic hub, and a late-night sober community. After graduating from UNC Asheville, she followed her long-held dream of opening a cafe. A first generation Cuban American, Eva crafted her cafe and her menu from her love of Cuban coffee and her family. It was an untraditional coffee shop, as it didn't open until the afternoon, and stayed open late into the night. The cafe hosted many local artists, both retailing local pieces, and hosting performances. In the heart of West Asheville, it was a beloved community space. Then, in 2026, Eva was notified by the NC Department of Transportation that her building would be acquired and torn down, in order to expand the I-26 highway. Initially Eva planned to use the compensation provided to re-open Haywood Famous, and find even better ways to serve her community, but the financial reality became unrealistic. Haywood Famous was already in a tough spot after Hurricane Helene, and even after scaling down to being the only employee, the business was not sustainable. As of December, Eva has left Asheville, and taken Haywood Famous with her.</p>
           <p>This model attempts to replicate the personality and warmth of a treasured community meeting space. All of the art and murals were carefully referenced from recent photographs. The cafe was small, but full of life and personal touches.</p>
         </div>
       </div>
@@ -230,15 +240,35 @@
       });
     })();
 
-    // Full screen buttons
+    // Model / video toggle (only does anything where a toggle exists) + full screen
     document.querySelectorAll('.media').forEach(function (media) {
-      var fs = media.querySelector('.fs-btn');
-      if (!fs) return;
-      if (!media.requestFullscreen) { fs.hidden = true; }
-      fs.addEventListener('click', function () {
-        if (document.fullscreenElement) { document.exitFullscreen(); }
-        else { media.requestFullscreen(); }
+      var buttons = media.querySelectorAll('.media-toggle button');
+      var panes = media.querySelectorAll('.media-pane');
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var show = btn.dataset.show;
+          buttons.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('on', active);
+            b.setAttribute('aria-pressed', active);
+          });
+          panes.forEach(function (pane) {
+            pane.hidden = pane.dataset.pane !== show;
+            var video = pane.querySelector('video');
+            if (video && pane.hidden) video.pause();
+          });
+        });
       });
+
+      var fs = media.querySelector('.fs-btn');
+      if (fs) {
+        if (!media.requestFullscreen) { fs.hidden = true; }
+        fs.addEventListener('click', function () {
+          if (document.fullscreenElement) { document.exitFullscreen(); }
+          else { media.requestFullscreen(); }
+        });
+      }
     });
   </script>
 </body>
